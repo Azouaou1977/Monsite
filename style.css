@@ -1,0 +1,69 @@
+
+.main{
+    width: 60%;
+    box-shadow: 1px 1px 10px silver;
+    margin-top: 20px;
+    padding: 10;
+}
+body {
+    background: rgb(103, 225, 193)
+}
+.haa{
+color: black;
+font-style: italic;
+}
+#id{
+    text-decoration:none
+}
+h1{
+    background: rgb(124, 231, 195);
+}
+h2{
+    font-family: 'Cairo', sans-serif;
+}
+h3{
+    font-family: 'Cairo', sans-serif;
+}
+input{
+    margin-bottom: 10px;
+    width: 20%;
+    font-family: 'Cairo', sans-serif;
+    font-size: 15px;
+    font-weight:bold;
+}
+button{
+    border: none;
+    padding: 10px;
+    width: 15%;
+    font-weight:  bold;
+    font-size: 15px;
+    background-color: #908bd3;
+    cursor: pointer;
+    font-family: 'Cairo', sans-serif;
+    margin-bottom: 15px;
+}
+label{
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    background-color: #1F87CF;
+    font-family: 'Cairo', sans-serif;
+    color: white;
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    font-weight: bold;
+}
+p{
+    font-family: 'Cairo', sans-serif;
+    background: rgb(237, 221, 221);
+}
+h2{
+    font-family: 'Cairo', sans-serif;
+    background: rgb(132, 235, 132);
+}
+

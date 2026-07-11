@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Inscriptions</title>
+    <link rel="stylesheet" href="style.css">
+    <style type="text/css"> 
+        div{
+            top: 70px;
+            position: relative;
+            background: green;
+            width: 40%;
+            left: 33%;
+        }
+        input{
+            font-size: 20px;
+            position: relative;
+            width: 66%;
+        }
+        label{
+            font-size: 15px;
+            position: relative;
+            width: 34%;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <center>
+            <label>Ajout d'un nouveau inscrit</label><br>
+        </center>
+    <form action="fun/adduser.php" method="get">
+        <label>Nom</label>
+        <input type="" name="Nom"><br>
+        <label>Prenom</label>
+        <input type="" name="Prénom"><br>
+        <label>Date de naissance</label>
+        <input type="date" name="Date de naissance" value><br>
+        <label>Téléphone</label>
+        <input type="tel" name="Téléphone"><br>
+        <label>Nom d'utilisateur</label>
+        <input type="" name="Nom d'utilisateur"><br>
+        <label>Mot de passe</label>
+        <input type="password" name="Mot de passe"><br>
+        <label>Confirmer Mot de passe</label>
+        <input style="width:250px;"type="password" name="Mot de passe"><br>
+        <label style="width:50px;">Sexe</label>
+        <label style="width:50px;">Masculin</label><input style="width:50px;" type="radio" name="Sexe" value="masculin" checked="">
+        <label style="width:50px;">Feminin</label><input style="width:50px;" type="radio" name="Sexe" value="feminin"><br>
+        <label>Wilaya</label>
+        <select style="width:75%; font-size: 15px;" name="Wilaya">
+            <option></option>
+            <option value="Adrar">Adrar</option>
+            <option value="Alger">Alger</option>
+            <option value="Oran">Oran</option>
+            <br>
+        </select>
+        
+    <center>
+        <input style="width:100%;" type="submit" name="">
+    </center>
+    </form>
+</div>
+</body>
+</html>
